@@ -1,0 +1,37 @@
+# Archivos de paquetes de Dart/Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Archivos específicos de Android
+android/local.properties
+android/key.properties
+android/app/src/main/res/drawable-*/
+android/app/src/main/res/mipmap-*/
+**/fastlane/report.xml
+
+# Archivos específicos de iOS y macOS
+ios/.generated/
+ios/Flutter/App.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+/Pods/
+DerivedData/
+*.receiver
+*.recorder
+
+# Archivos de configuración de editores (VS Code, IntelliJ)
+.vscode/
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.settings/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
